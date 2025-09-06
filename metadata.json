@@ -1,0 +1,5 @@
+{
+  "name": "GLYPH: AI Visual Engine",
+  "description": "An AI-powered 'designer-in-a-box' that turns a single natural-language brief into a cohesive visual brand kit, including a logo, color palette, typography, banners, and illustrations, with a chat loop for iterative refinement.",
+  "requestFramePermissions": []
+}
